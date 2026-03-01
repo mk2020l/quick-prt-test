@@ -1,8 +1,10 @@
-\# 🚀 Pull Request
+# New Pull Request template
+
+# 🚀 Pull Request
 
 
 
-\## ✅ What
+## ✅ What
 
 
 
@@ -14,7 +16,7 @@ Brief summary of the change.
 
 
 
-\## 🎯 Why
+## 🎯 Why
 
 
 
@@ -28,7 +30,7 @@ Why is this change needed?
 
 
 
-\## 🛠️ How
+## 🛠️ How
 
 
 
@@ -40,15 +42,15 @@ Short explanation of the implementation approach.
 
 
 
-\## 🧪 Testing
+## 🧪 Testing
 
 
 
-\* \[ ] Tests added/updated
+* [ ] Tests added/updated
 
-\* \[ ] Manually tested
+* [ ] Manually tested
 
-\* \[ ] CI passes
+* [ ] CI passes
 
 
 
@@ -60,7 +62,7 @@ Notes:
 
 
 
-\## 📸 Screenshots (if UI change)
+## 📸 Screenshots (if UI change)
 
 
 
@@ -72,13 +74,13 @@ Before / After
 
 
 
-\## ⚠️ Breaking Changes
+## ⚠️ Breaking Changes
 
 
 
-\* \[ ] No
+* [ ] No
 
-\* \[ ] Yes (explain below)
+* [ ] Yes (explain below)
 
 
 
@@ -86,15 +88,15 @@ Before / After
 
 
 
-\## 📋 Checklist
+## 📋 Checklist
 
 
 
-\* \[ ] Self-reviewed
+* [ ] Self-reviewed
 
-\* \[ ] No debug code
+* [ ] No debug code
 
-\* \[ ] Documentation updated (if needed)
+* [ ] Documentation updated (if needed)
 
 
 
