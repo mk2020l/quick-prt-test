@@ -1,0 +1,111 @@
+# 🔧 Chore / Maintenance
+
+## 🔗 Related Issue / Ticket
+Related to #
+Closes # (if applicable)
+
+---
+
+## 📌 Summary of Changes
+
+<!-- Briefly describe what this PR updates or maintains -->
+- 
+- 
+- 
+
+---
+
+## 🗂️ Type of Maintenance
+
+- [ ] Dependency update
+- [ ] Build/CI configuration change
+- [ ] Code formatting / linting
+- [ ] Refactor (no functional change)
+- [ ] Documentation update
+- [ ] Test cleanup
+- [ ] Infrastructure update
+- [ ] Other (describe below)
+
+Details:
+
+---
+
+## 🎯 Purpose / Motivation
+
+<!-- Why is this change needed? -->
+- Security patch
+- Performance improvement
+- Technical debt reduction
+- Tooling update
+- Codebase consistency
+- Other:
+
+Explanation:
+
+---
+
+## 🛠️ Implementation Details
+
+<!-- Any relevant technical notes -->
+- 
+- 
+
+---
+
+## 🧪 Testing & Verification
+
+- [ ] All existing tests pass
+- [ ] CI pipeline validated
+- [ ] Manual verification performed (if applicable)
+- [ ] No runtime behavior changed
+
+Verification notes:
+
+---
+
+## 📦 Deployment Impact
+
+- [ ] No deployment impact
+- [ ] Requires rebuild only
+- [ ] Requires configuration update
+- [ ] Requires environment variable change
+- [ ] Requires version bump
+
+Details:
+
+---
+
+## ⚠️ Risk Assessment
+
+- [ ] Low risk (no behavior changes)
+- [ ] Medium risk (internal refactor)
+- [ ] High risk (explain below)
+
+Explanation:
+
+---
+
+## 🔄 Rollback Plan
+
+<!-- If something breaks, how do we revert? -->
+- Revert PR
+- Restore previous dependency version
+- Other:
+
+---
+
+## 📋 Checklist
+
+- [ ] No functional changes introduced
+- [ ] Changes are scoped and minimal
+- [ ] No unrelated modifications included
+- [ ] Documentation updated (if needed)
+- [ ] CI checks passing
+- [ ] Version numbers updated (if applicable)
+
+---
+
+## 👀 Reviewer Notes
+
+<!-- Anything specific reviewers should double-check -->
+- 
